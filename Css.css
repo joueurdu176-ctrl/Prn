@@ -1,0 +1,51 @@
+body {
+margin: 0;
+padding: 0;
+display: flex;
+justify-content: center;
+align-items: center;
+min-height: 100vh;
+background: linear-gradient(135deg, #ffe5ec, #ffb3c6);
+font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.card {
+background: white;
+padding: 40px;
+border-radius: 20px;
+box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+text-align: center;
+max-width: 400px;
+width: 90%;
+}
+
+.heart {
+font-size: 50px;
+animation: heartbeat 1.2s infinite;
+}
+
+h1 {
+color: #ff4d6d;
+margin-top: 20px;
+}
+
+.message {
+color: #555;
+line-height: 1.6;
+font-size: 1.1em;
+}
+
+.signature {
+margin-top: 30px;
+font-style: italic;
+color: #ff758f;
+font-weight: bold;
+}
+
+@keyframes heartbeat {
+0% { transform: scale(1); }
+20% { transform: scale(1.1); }
+40% { transform: scale(1); }
+60% { transform: scale(1.1); }
+100% { transform: scale(1); }
+}
